@@ -2,5 +2,5 @@
 
 
 
-!\[Fruit Hunter Screenshot](/images/1.png)
+!\[Fruit Hunter Screenshot](images/1.png)
 
